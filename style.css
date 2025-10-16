@@ -1,0 +1,44 @@
+
+head {
+    font-size: 25px;
+    color : rgb(255, 255, 255);
+}
+.inicio {
+    text-align: center;
+}
+p {
+    font-size: 23px;
+    color : rgb(0, 0, 0);
+}
+body {
+    background: linear-gradient(to bottom, #7dd4f1, #b3a2a2);
+}
+
+.foto {
+    text-align: center;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 200px;
+    margin-top: 20px;
+}
+iframe {
+    display: block;
+    margin: 0 auto;
+}
+h1 {
+    text-align: center;
+    color: blue;
+}
+table {
+    border-collapse: collapse;
+      margin-left: auto;
+    margin-right: auto;
+}
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
